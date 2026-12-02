@@ -1,5 +1,12 @@
-node_modules
+docs/
+rules/
+.claude
 .env
+.env.*
+node_modules/
 database.sqlite
 feedbackData.json
 scratch/
+logs/
+dist/
+public/uploads/
