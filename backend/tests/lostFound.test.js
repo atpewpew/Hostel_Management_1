@@ -75,7 +75,10 @@ describe("Lost & Found API", () => {
     const college = await createTestCollege();
     const hostel = await createTestHostel(college._id);
     const finder = await createTestStudent(college._id, hostel._id);
-    const owner = await createTestStudent(college._id, hostel._id);
+    const owner = await createTestStudent(college._id, hostel._id, {
+      email: "owner@test.edu",
+      rollNo: "102",
+    });
 
     const foundItem = await LostFound.create({
       title: "Found Boat Earphones Case",
